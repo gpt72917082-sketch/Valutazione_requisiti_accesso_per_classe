@@ -32,7 +32,7 @@ L'applicazione include il database multicriterio completo per le **19 classi di 
 2. **A-11**: Discipline letterarie e latino nei licei
 3. **A-12**: Discipline letterarie nell'istruzione secondaria di I e II grado (D.M. 255/2023 - ex A-12 ed ex A-22)
 4. **A-13**: Discipline letterarie, latino e greco nel liceo classico
-5. **A-18**: Filosofia e scienze umane
+5. **A-18**: Filosofia e scienze umane (inclusa LM-50, LM-51, LM-78, LM-85, etc.)
 6. **A-19**: Filosofia e storia nei licei
 7. **A-20**: Fisica
 8. **A-26**: Matematica
@@ -70,14 +70,3 @@ Assicurati di avere **Python 3.10+** installato sul tuo computer, quindi:
 2. Accedi a Streamlit Community Cloud autenticandoti con GitHub.
 3. Clicca su **"New app"**, seleziona il repository, imposta  come branch e  come file principale.
 4. Clicca su **"Deploy!"**. L'applicazione installerà automaticamente tutte le librerie da  e sarà visibile online in circa 1 minuto.
-
----
-
-## 📖 Riferimenti Normativi
-
-* **D.P.R. 14 febbraio 2016, n. 19**: Regolamento recante disposizioni per la razionalizzazione ed accorpamento delle classi di concorso.
-* **D.M. 9 maggio 2017, n. 259**: Revisione dei titoli di accesso alle classi di concorso.
-* **D.M. 22 dicembre 2023, n. 255**: Modifiche e integrazioni alle tabelle di accesso alle classi di concorso della scuola secondaria.
-* **D.Lgs. 13 aprile 2017, n. 59**: Riordino, adeguamento e semplificazione del sistema di formazione iniziale e di reclutamento dei docenti.
-* **DPCM 23 agosto 2023**: Definizione del percorso universitario e accademico di formazione iniziale dei docenti delle scuole secondarie (incluso Art. 13 per seconde abilitazioni).
-* **D.I. 9 luglio 2009**: Equiparazione tra i diplomi di laurea di vecchio ordinamento, lauree specialistiche e lauree magistrali ai fini della partecipazione ai concorsi pubblici.
